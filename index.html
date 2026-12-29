@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PRISM FLUX - Digital Innovation Studio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#header">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="header">
+    <div class="container">
+      <a class="navbar-brand" href="#home"><span class="diamond"></span> <b class="text-info">PRISM</b> <span
+          class="fw-light">FLUX</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+        aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto gap-lg-4">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#stats">Metrics</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Arsenal</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Carousel -->
+  <section id="home">
+    <div class="swiper">
+      <div class="swiper-pagination"></div>
+      <div class="swiper-wrapper" id="projects"></div>
+      <div class="arrows"><button class="prev">‹</button><button class="next">›</button></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="container">
+    <h2 class="title">Refracting Ideas<br>Into Reality</h2>
+    <p class="sub">At PRISM FLUX, we transform complex challenges into elegant solutions through cutting-edge technology
+      and visionary design.</p>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 p-4">
+          <div class="circle soft">💎</div>
+          <h3 class="h5 text-uppercase">Innovation</h3>
+          <p class="sub m-0">Breaking boundaries with revolutionary approaches that redefine industry standards. Elevate
+            your designs with premium vector stickers from <a href="https://www.vectorsticker.com" target="_blank"
+              rel="nofollow">VectorSticker</a>.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-4">
+          <div class="circle soft">🔬</div>
+          <h3 class="h5 text-uppercase">Precision</h3>
+          <p class="sub m-0">Every pixel and every line of code is perfectly crafted by <a href="https://templatemo.com"
+              target="_blank" rel="nofollow">TemplateMo</a>, with stunning visuals from <a href="https://unsplash.com"
+              target="_blank" rel="nofollow">Unsplash</a>.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-4">
+          <div class="circle soft">∞</div>
+          <h3 class="h5 text-uppercase">Evolution</h3>
+          <p class="sub m-0">Continuous adaptation and growth, building timeless solutions. Boost your productivity with
+            the timer tools at <a href="https://timermo.com" target="_blank" rel="nofollow">TimerMo</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Metrics -->
+  <section id="stats" class="container">
+    <h2 class="title">Performance Metrics</h2>
+    <p class="sub">Real-time analytics and achievements powered by cutting-edge technology</p>
+    <div class="row g-3">
+      <div class="col-6 col-md-3">
+        <div class="card h-100 p-3">
+          <div class="circle">🚀</div>
+          <div class="number" data-target="150">0</div>
+          <div class="small text-uppercase mb-2">Projects Completed</div>
+          <p class="sub small m-0">Successfully delivered enterprise-level solutions across multiple industries.</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="card h-100 p-3">
+          <div class="circle">⚡</div>
+          <div class="number" data-target="99">0</div>
+          <div class="small text-uppercase mb-2">Client Satisfaction %</div>
+          <p class="sub small m-0">Maintaining excellence through continuous feedback and agile methods.</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="card h-100 p-3">
+          <div class="circle">🏆</div>
+          <div class="number" data-target="25">0</div>
+          <div class="small text-uppercase mb-2">Industry Awards</div>
+          <p class="sub small m-0">Recognized globally for innovation in digital transformation.</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="card h-100 p-3">
+          <div class="circle">💎</div>
+          <div class="number" data-target="500">0</div>
+          <div class="small text-uppercase mb-2">Code Commits Daily</div>
+          <p class="sub small m-0">Continuous integration with automated testing for code quality.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="container">
+    <h2 class="title">Technical Arsenal</h2>
+    <p class="sub">Mastery of cutting-edge technologies and frameworks</p>
+    <div class="nav nav-pills justify-content-center gap-2 mb-4"><button class="nav-link active" data-bs-toggle="pill"
+        data-category="all">All Skills</button><button class="nav-link" data-bs-toggle="pill"
+        data-category="frontend">Frontend</button><button class="nav-link" data-bs-toggle="pill"
+        data-category="backend">Backend</button><button class="nav-link" data-bs-toggle="pill"
+        data-category="cloud">Cloud &amp; DevOps</button><button class="nav-link" data-bs-toggle="pill"
+        data-category="emerging">Emerging Tech</button></div>
+    <div class="d-flex flex-wrap justify-content-center" id="skillList"></div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="container">
+    <h2 class="title">Initialize Connection</h2>
+    <p class="sub">Ready to transform your vision into reality? Let&rsquo;s connect.</p>
+    <div class="row g-4 text-start">
+      <div class="col-md-5">
+        <div class="card h-100 p-3"><a class="info" href="https://maps.google.com/?q=Silicon+Valley+CA+94025">
+            <div class="circle m-0">📍</div>
+            <div><b>LOCATION</b><br><span class="sub">Silicon Valley, CA 94025</span></div>
+          </a><a class="info" href="mailto:hello@prismflux.io">
+            <div class="circle m-0">📧</div>
+            <div><b>EMAIL</b><br><span class="sub">hello@prismflux.io</span></div>
+          </a><a class="info" href="tel:+15551234567">
+            <div class="circle m-0">📱</div>
+            <div><b>PHONE</b><br><span class="sub">+1 (555) 123-4567</span></div>
+          </a><a class="info" href="https://calendly.com">
+            <div class="circle m-0">📅</div>
+            <div><b>SCHEDULE MEETING</b><br><span class="sub">Book a consultation</span></div>
+          </a></div>
+      </div>
+      <div class="col-md-7">
+        <form class="card p-4" id="contactForm">
+          <label class="form-label small" for="name">NAME</label><input class="form-control mb-3" id="name" type="text"
+            required><label class="form-label small" for="email">EMAIL</label><input class="form-control mb-3"
+            id="email" type="email" required><label class="form-label small" for="subject">SUBJECT</label><input
+            class="form-control mb-3" id="subject" type="text" required>
+          <label class="form-label small" for="message">MESSAGE</label>
+          <textarea class="form-control mb-3" id="message" rows="4" required></textarea>
+          <button class="gradient" type="submit">TRANSMIT MESSAGE</button>
+          <div class="alert alert-success mt-3 d-none" id="success">Thank you! (Demo form: no message is sent.)</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="container border-top py-5">
+    <div class="row g-4">
+      <div class="col-lg-6">
+        <p><span class="diamond"></span> <b class="text-info">PRISM</b> <span class="fw-light">FLUX</span></p>
+        <p class="sub">Refracting complex challenges into brilliant solutions through art, science, and technology.</p>
+      </div>
+      <div class="col-4 col-lg-2">
+        <h4 class="h6 text-uppercase">Services</h4><a class="d-block sub" href="#">Web Development</a><a
+          class="d-block sub" href="#">App Development</a><a class="d-block sub" href="#">Cloud Solutions</a><a
+          class="d-block sub" href="#">AI Integration</a>
+      </div>
+      <div class="col-4 col-lg-2">
+        <h4 class="h6 text-uppercase">Company</h4><a class="d-block sub" href="#">About Us</a><a class="d-block sub"
+          href="#">Our Team</a><a class="d-block sub" href="#">Careers</a><a class="d-block sub" href="#">Press Kit</a>
+      </div>
+      <div class="col-4 col-lg-2">
+        <h4 class="h6 text-uppercase">Resources</h4><a class="d-block sub" href="#">Documentation</a><a
+          class="d-block sub" href="#">API Reference</a><a class="d-block sub" href="#">Blog</a><a class="d-block sub"
+          href="#">Support</a>
+      </div>
+    </div>
+    <p class="sub border-top pt-3 mt-4">© 2026 PRISM FLUX. All rights reserved. Designed by <a
+        href="https://templatemo.com" target="_blank" rel="nofollow">TemplateMo</a></p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/countup.js@2.8.0/dist/countUp.umd.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
