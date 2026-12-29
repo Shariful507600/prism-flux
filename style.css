@@ -204,27 +204,6 @@ section {
   font-size: 20px;
 }
 
-/* social bar */
-.social {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  width: 100%;
-  padding-top: 6px;
-}
-
-.social a {
-  font-size: 12px;
-  padding: 3px 12px;
-  border: 1px solid #9945ff;
-  border-radius: 20px;
-  color: #fff;
-}
-
-.social a:hover {
-  background: #9945ff;
-}
-
 /* উপরে ওঠার বাটন */
 html {
   scroll-behavior: smooth;
@@ -254,4 +233,70 @@ html {
 
 section {
   scroll-margin-top: 30px;
+}
+
+/* social আইকন */
+#home {
+  position: relative;
+}
+
+.social {
+  position: absolute;
+  top: 100px;
+  left: 30px;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.social a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #9945ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.social a:hover {
+  transform: scale(1.15);
+}
+
+.social .fb:hover {
+  background: #1877f2;
+}
+
+.social .yt:hover {
+  background: #ff0000;
+}
+
+.social .tw:hover {
+  background: #000;
+}
+
+.social .in:hover {
+  background: #0a66c2;
+}
+
+/* আমার ছবি */
+.me-photo {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  padding: 4px;
+  background: linear-gradient(135deg, #9945ff, #00ffff);
+}
+
+/* মোবাইল */
+@media (max-width: 767px) {
+  .social {
+    flex-direction: row;
+    left: 50%;
+    transform: translateX(-50%);
+  }
 }
