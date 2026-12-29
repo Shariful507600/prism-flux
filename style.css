@@ -203,3 +203,55 @@ section {
   height: 45px;
   font-size: 20px;
 }
+
+/* social bar */
+.social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 100%;
+  padding-top: 6px;
+}
+
+.social a {
+  font-size: 12px;
+  padding: 3px 12px;
+  border: 1px solid #9945ff;
+  border-radius: 20px;
+  color: #fff;
+}
+
+.social a:hover {
+  background: #9945ff;
+}
+
+/* উপরে ওঠার বাটন */
+html {
+  scroll-behavior: smooth;
+}
+
+.top-btn {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 1000;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #9945ff, #00a8ff);
+  color: #fff;
+  font-size: 22px;
+}
+
+/* carousel এর বাকি dot দেখা যাবে */
+.swiper {
+  --swiper-pagination-bullet-inactive-color: #888;
+  --swiper-pagination-bullet-inactive-opacity: 0.6;
+}
+
+section {
+  scroll-margin-top: 30px;
+}
